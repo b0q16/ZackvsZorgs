@@ -1,1 +1,3 @@
-# ZackvsZorgs
+# ZackvsZorgs<img width="441" height="367" alt="Screenshot 2026-05-05 at 3 09 13 PM" src="https://github.com/user-attachments/assets/ee389e25-e4b9-407a-bfed-be273dc7b8ee" />
+This game was made for a final in a college class that I took in Berkeley. This game genre was inspired by a previous project I did in the class, which was sci-fi-based. The character you play as is named Zack, and the alien you face is named Zorg. These two are brothers. A tragic event happened that caused both brothers to gain powers. Zack had his body enhanced and gained the ability to breathe in space. However, Zorg had his body mutated into some kind of alien. Both are fighting against each other. Zack wants to escape space and go home, but Zorg isn't allowing him to.
+https://www.youtube.com/watch?v=eLF4NMFAe5U ( Music that I used for the background music)
